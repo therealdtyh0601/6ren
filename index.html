@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lumi • 大六壬三部曲 Free</title>
+  <link rel="stylesheet" href="assets/theme.css" />
+  <meta name="color-scheme" content="dark" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="title">Lumi • 大六壬三部曲 Free</div>
+        <div class="sub">三部曲 · Free • <span data-watermark></span></div>
+      </div>
+    </div>
+    <div class="links">
+      <a class="pill" href="index.html">首页</a>
+      <a class="pill" href="phase1.html">① 定局</a>
+      <a class="pill" href="phase2.html">② 读象</a>
+      <a class="pill" href="phase3.html">③ 应事</a>
+      <a class="pill" href="about.html">说明</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="hero">
+  <div class="h1">大六壬三部曲 · for dummies（Lumi Free App）</div>
+  <div class="h2">① 能不能玩 → ② 会怎么走 → ③ 我现在怎么办</div>
+</div>
+
+<div class="grid cols2">
+  <div class="card">
+    <div class="hd">
+      <div class="k">案件信息</div>
+      <span class="badge">本地保存</span>
+    </div>
+    <div class="bd">
+      <div class="row cols2">
+        <div>
+          <label>主题（给自己看的）</label>
+          <input id="caseTitle" placeholder="例如：要不要换工作 / 这个合作能不能做" />
+        </div>
+        <div>
+          <label>建档时间</label>
+          <div class="notice"><span id="caseCreatedAt"></span></div>
+        </div>
+      </div>
+
+      <label>你真正要问的那一句</label>
+      <textarea id="caseQuestion" placeholder="例如：我现在推进会不会翻车？如果不推进，应该怎么换线？"></textarea>
+
+      <div class="btnrow">
+        <button class="primary" id="saveCase">保存</button>
+        <button id="exportMD">复制全记录（Markdown）</button>
+        <button class="danger" id="resetCase">清空</button>
+      </div>
+
+      <hr class="sep" />
+      <div class="small" id="snapshot"></div>
+      <div class="notice" style="margin-top:10px">
+        使用方式：先去 <b>① 定局</b> 给关键变量评分 → 再去 <b>② 读象</b> 看走势 → 最后到 <b>③ 应事</b> 写行动方案。
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hd">
+      <div class="k">三部曲入口</div>
+      <span class="badge">3 steps</span>
+    </div>
+    <div class="bd">
+      <div class="grid" style="gap:10px">
+        <div class="card" style="box-shadow:none;background:rgba(0,0,0,.10)">
+          <div class="bd">
+            <div class="tag">① 定局</div>
+            <div style="margin-top:8px" class="small">先判断：这局值不值得下场？（动力/阻力/信息质量）</div>
+            <div class="btnrow"><a class="btn primary" href="phase1.html">进入 ①</a></div>
+          </div>
+        </div>
+        <div class="card" style="box-shadow:none;background:rgba(0,0,0,.10)">
+          <div class="bd">
+            <div class="tag">② 读象</div>
+            <div style="margin-top:8px" class="small">再判断：事情会怎么演？（推进/拖延/背刺/翻盘）</div>
+            <div class="btnrow"><a class="btn primary" href="phase2.html">进入 ②</a></div>
+          </div>
+        </div>
+        <div class="card" style="box-shadow:none;background:rgba(0,0,0,.10)">
+          <div class="bd">
+            <div class="tag">③ 应事</div>
+            <div style="margin-top:8px" class="small">最后落地：我现在怎么做？（节奏/护栏/止损线）</div>
+            <div class="btnrow"><a class="btn primary" href="phase3.html">进入 ③</a></div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="sep" />
+      <div class="notice">
+        小提示：评分不是“真理”，它是让你把隐形变量讲清楚。讲清楚 → 就不容易做蠢决定。
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+  import { setupHome } from "./assets/helpers.js";
+  setupHome();
+</script>
+
+<div class="footer">
+  <div>本工具：三部曲决策辅助（离线，本地储存）。</div>
+  <div>提示：它不是“保证成功”的机器，是“避免送头”的仪表盘。</div>
+</div>
+</div>
+</body>
+</html>

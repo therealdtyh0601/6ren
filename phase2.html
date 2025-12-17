@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lumi • ② 读象</title>
+  <link rel="stylesheet" href="assets/theme.css" />
+  <meta name="color-scheme" content="dark" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="title">Lumi • ② 读象</div>
+        <div class="sub">三部曲 · Free • <span data-watermark></span></div>
+      </div>
+    </div>
+    <div class="links">
+      <a class="pill" href="index.html">首页</a>
+      <a class="pill" href="phase1.html">① 定局</a>
+      <a class="pill" href="phase2.html">② 读象</a>
+      <a class="pill" href="phase3.html">③ 应事</a>
+      <a class="pill" href="about.html">说明</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="hero">
+  <div class="h1">② 读象：会怎么走</div>
+  <div class="h2">再看剧情线（谁主动 / 表里一致 / 时间窗 / 反复 / 暗雷）</div>
+</div>
+
+<div class="card">
+  <div class="hd">
+    <div class="k">即时结论</div>
+    <div class="score">
+      <span class="tag" id="lab"></span>
+      <span class="kbd" id="pct"></span>
+      <span class="meter"><i></i></span>
+    </div>
+  </div>
+  <div class="bd">
+    <div class="notice" id="hint"></div>
+    <div class="btnrow">
+      <button class="primary" id="savePhase">保存</button>
+      <button id="copyPhase">复制全记录（Markdown）</button>
+      <a class="btn" href="phase3.html">下一步 →</a>
+    </div>
+  </div>
+</div>
+
+<div style="height:12px"></div>
+<div id="qWrap"></div>
+
+<script type="module">
+  import { setupPhase } from "./assets/helpers.js";
+  const questions = [{"key": "主动方", "title": "谁更主动", "help": "主动的一方通常更能定节奏；被动的一方更容易受伤。", "scale": {"0": "你完全被动", "1": "你偏被动", "2": "双方差不多", "3": "你偏主动", "4": "你完全主动"}}, {"key": "一致性", "title": "表里一致", "help": "对方说的、做的、想要的是否一致？不一致 → 常见反复。", "scale": {"0": "高度不一致：很可能在演", "1": "不太一致：说得漂亮做不到", "2": "一般：偶尔不一致", "3": "比较一致", "4": "高度一致：可信"}}, {"key": "节奏", "title": "节奏与窗口", "help": "现在是不是适合动的时间窗？时间窗错了，努力变浪费。", "scale": {"0": "明显错窗：现在动=送", "1": "偏早/偏晚：要等信号", "2": "一般：可小步试", "3": "不错：可以推进", "4": "黄金窗：动作越快越好"}}, {"key": "反复", "title": "反复风险", "help": "反复=拖延+内耗。反复越高，越需要护栏。", "scale": {"0": "极高：会反复拉扯", "1": "很高：几次后还会翻", "2": "中等：可控", "3": "不高", "4": "几乎没有：很稳"}}, {"key": "暗雷", "title": "暗雷（背刺/隐藏条款）", "help": "看不见的坑，比看得见的更致命。", "scale": {"0": "暗雷极多：不透明", "1": "暗雷不少：细节不愿说", "2": "有一些：需要核对", "3": "不多：可通过合同/证据压住", "4": "几乎无：透明"}}];
+  const weights = {"主动方": 2, "一致性": 2, "节奏": 2, "反复": 1, "暗雷": 2};
+  setupPhase(2, questions, weights, "phase2");
+</script>
+
+<div class="footer">
+  <div>本工具：三部曲决策辅助（离线，本地储存）。</div>
+  <div>提示：它不是“保证成功”的机器，是“避免送头”的仪表盘。</div>
+</div>
+</div>
+</body>
+</html>

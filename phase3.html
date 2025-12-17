@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lumi • ③ 应事</title>
+  <link rel="stylesheet" href="assets/theme.css" />
+  <meta name="color-scheme" content="dark" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="title">Lumi • ③ 应事</div>
+        <div class="sub">三部曲 · Free • <span data-watermark></span></div>
+      </div>
+    </div>
+    <div class="links">
+      <a class="pill" href="index.html">首页</a>
+      <a class="pill" href="phase1.html">① 定局</a>
+      <a class="pill" href="phase2.html">② 读象</a>
+      <a class="pill" href="phase3.html">③ 应事</a>
+      <a class="pill" href="about.html">说明</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="hero">
+  <div class="h1">③ 应事：我现在怎么办</div>
+  <div class="h2">把建议写成“可执行”，不是写成“玄学”</div>
+</div>
+
+<div class="grid cols2">
+  <div class="card">
+    <div class="hd">
+      <div class="k">行动卡</div>
+      <span class="badge">落地</span>
+    </div>
+    <div class="bd">
+      <label>行动建议（一句话）</label>
+      <input id="p3_action" placeholder="例如：小步试水 + 先拿证据 + 不做重押" />
+
+      <label>节奏（怎么推进）</label>
+      <textarea id="p3_pace" placeholder="例如：7天内做A验证；若通过，再推进B；每一步都有退出按钮。"></textarea>
+
+      <label>护栏（避免翻车的规则）</label>
+      <textarea id="p3_guardrail" placeholder="例如：只用书面确认；不先垫钱；关键条款必须写进合同；保留截图/邮件。"></textarea>
+
+      <label>止损线（什么时候撤）</label>
+      <textarea id="p3_stopline" placeholder="例如：对方连续两次反复；信息仍不透明；关键人不出面；成本超过RM___。"></textarea>
+
+      <div class="btnrow">
+        <button class="primary" id="saveP3">保存</button>
+        <button id="exportMD2">复制全记录（Markdown）</button>
+        <a class="btn" href="index.html">回首页</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hd">
+      <div class="k">备注</div>
+      <span class="badge">可选</span>
+    </div>
+    <div class="bd">
+      <div class="notice">
+        你可以把你“真实担心的点”写出来。很多时候，写出来就已经把恐惧变成变量了。
+      </div>
+      <label>自由备注</label>
+      <textarea id="notes" placeholder="例如：我担心对方拖；我怕自己冲动；我需要一个可退出的节奏。"></textarea>
+
+      <hr class="sep" />
+      <div class="small">
+        小建议：如果你要把它做成“占测感”，下一版可以接入：时间戳→起课→自动生成象意文本。
+        但 Free 版先把“决策三段式”打磨到好用。
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+  import { setupPhase3 } from "./assets/helpers.js";
+  setupPhase3();
+</script>
+
+<div class="footer">
+  <div>本工具：三部曲决策辅助（离线，本地储存）。</div>
+  <div>提示：它不是“保证成功”的机器，是“避免送头”的仪表盘。</div>
+</div>
+</div>
+</body>
+</html>
